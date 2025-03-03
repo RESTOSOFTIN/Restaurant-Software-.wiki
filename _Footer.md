@@ -1,0 +1,1 @@
+Restaurant software ![Restaurant software ](https://restaurantsoftwaremanagement.com/wp-content/uploads/2024/11/restaurant-software.webp)
